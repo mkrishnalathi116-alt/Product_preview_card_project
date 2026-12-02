@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --green_500: hsl(158, 36%, 37%);
+    --green_700: hsl(158, 42%, 18%); 
+    --black: hsl(212, 21%, 14%);
+    --grey: hsl(228, 12%, 48%);
+    --cream: hsl(30, 38%, 92%);
+    --white: hsl(0, 0%, 100%);
+}
+.product-card {
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    border-radius: 12px;
+    overflow: hidden;
+/* product card justify-content: space-between;
+ki wajah se sabse upar tha aur sabse neeche tha footer.
+margin auto se ye item aur iske neeche ke empty space tha 
+joki margin auto se ye apne poore space aur background 
+default margin mei barabar hogya. */
+}
+body {
+    font-family: Montserrat, sans-serif;
+    background-color: var(--cream);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    line-height: 1.5;
+    min-height: 100vh;
+    font-size: 1.25rem;
+    font-weight: 500,700;
+}
+/* body ki height content jitni hoti hai. 
+Agar content kam hoga to body ki height kam ho jayegi. 
+Agar content zyada hoga to body ki height zyada ho jayegi. 
+Isliye min-height use karte hai taki body ki height 
+kam se kam 100vh ho. iska matlab body ki height 
+web page ke entire height ko ensure karta hai. 
+*/
+.footer {
+    text-align: center;
+    padding-bottom: 20px;
+}
+.all-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px;
+    background-color: var(--white);
+    max-width: 312.5px;
+}
+.image img {
+    display: block;
+    max-width: 312.5px;
+}
+.eyebrow {
+    color: var(--grey);
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+.all-details h1 {
+    line-height: 1;
+    font-family: Fraunces;
+    color: var(--black);
+    font-weight: 700;
+}
+.description {
+    color: var(--grey);  
+}
+.price {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.discounted {
+    color: var(--green_500);
+    font-size: 2rem;
+    font-weight: 700;
+}
+.original-price {
+    font-size: 0.8rem;
+    color: var(--grey);
+    text-decoration: line-through;
+}
+.add-to-cart {
+    color: var(--white);
+    background-color: var(--green_500);
+    padding: 16px;
+    font-size: 1.25rem;
+    border-radius: 8px;
+    border: none;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
