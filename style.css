@@ -97,7 +97,7 @@ web page ke entire height ko ensure karta hai.
     gap: 10px;
     justify-content: center;
 }
-@media (min-width: 768px) {
+@media (max-width: 768px) {
     .product-card {
         flex-direction: column;
     }
